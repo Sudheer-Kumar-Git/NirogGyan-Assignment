@@ -1,0 +1,11 @@
+.appointment-form {
+  padding: 2rem;
+  max-width: 400px;
+  margin: auto;
+}
+
+.appointment-form form {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}

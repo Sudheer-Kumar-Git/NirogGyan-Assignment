@@ -1,0 +1,23 @@
+[
+  {
+    "id": 1,
+    "name": "Dr. Asha Mehta",
+    "specialization": "Cardiologist",
+    "profileImage": "https://media.istockphoto.com/id/638647058/photo/we-offer-our-patients-premium-healthcare-here.jpg?s=612x612&w=0&k=20&c=pek5ehwgsZNPemeEh4bObQ1U5DRPEs0WHleosG-daa8=",
+    "availability": "Available Today"
+  },
+  {
+    "id": 2,
+    "name": "Dr. Ravi Kumar",
+    "specialization": "Dermatologist",
+    "profileImage": "https://static.vecteezy.com/system/resources/thumbnails/026/375/249/small_2x/ai-generative-portrait-of-confident-male-doctor-in-white-coat-and-stethoscope-standing-with-arms-crossed-and-looking-at-camera-photo.jpg",
+    "availability": "Fully Booked"
+  },
+  {
+    "id": 3,
+    "name": "Dr. Sneha Patil",
+    "specialization": "Neurologist",
+    "profileImage": "https://t3.ftcdn.net/jpg/03/13/77/82/360_F_313778250_Y0o5can6MA490Nt7G6p03Zfu5fKmWCIv.jpg",
+    "availability": "On Leave"
+  }
+]
